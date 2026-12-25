@@ -1,0 +1,235 @@
+
+/* Main App */
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e1b4b);
+  color: #ffffff;
+  padding-bottom: 50px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: 45px 20px;
+  background: linear-gradient(135deg, #6d28d9, #9333ea);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.header h1 {
+  color: white;
+  font-size: 38px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.header p {
+  color: #ede9fe;
+  font-size: 17px;
+}
+
+/* Main Container */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 35px auto;
+}
+
+/* Form Card */
+.form-card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.form-card h2 {
+  color: #c084fc;
+  margin-bottom: 25px;
+  font-size: 25px;
+}
+
+/* Form */
+.form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-card label {
+  color: #e2e8f0;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.form-card input,
+.form-card textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  background: #0f172a;
+  color: white;
+  font-size: 15px;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+  border-color: #a855f7;
+  box-shadow: 0 0 0 2px rgba(168, 85, 247, 0.2);
+}
+
+.form-card textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+/* Buttons */
+.submit-btn,
+.cancel-btn {
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 12px;
+  transition: 0.3s;
+}
+
+.submit-btn {
+  background: #9333ea;
+  color: white;
+}
+
+.submit-btn:hover {
+  background: #7e22ce;
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cancel-btn {
+  background: #475569;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background: #334155;
+}
+
+/* Error */
+.error {
+  background: #7f1d1d;
+  color: #fecaca;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Posts Section */
+.posts-section h2 {
+  color: #c084fc;
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+.empty {
+  text-align: center;
+  color: #cbd5e1;
+  padding: 30px;
+  background: #1e293b;
+  border-radius: 12px;
+}
+
+/* Posts Grid */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+/* Post Card */
+.post-card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  transition: 0.3s;
+  overflow-wrap: anywhere;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  border-color: #a855f7;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.post-card h3 {
+  color: #c084fc;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.author {
+  color: #a78bfa;
+  margin-bottom: 15px;
+}
+
+.content {
+  color: #cbd5e1;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Action Buttons */
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 7px;
+  background: #7c3aed;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  opacity: 0.85;
+}
+
+.actions .delete-btn {
+  background: #dc2626;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .header {
+    padding: 30px 15px;
+  }
+
+  .header h1 {
+    font-size: 28px;
+  }
+
+  .container {
+    width: 94%;
+    margin: 20px auto;
+  }
+
+  .form-card {
+    padding: 20px;
+  }
+
+  .posts-grid {
+    grid-template-columns: 1fr;
+  }
+}
